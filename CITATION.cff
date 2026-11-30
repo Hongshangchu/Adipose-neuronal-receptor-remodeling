@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite the original public datasets and the associated research manuscript."
+authors:
+  - family-names: "Liu"
+    given-names: "Ziyu"
+  - family-names: "Qi"
+    given-names: "Jianguo"
+  - family-names: "Liu"
+    given-names: "Yong"
+  - family-names: "Chu"
+    given-names: "Hongshang"
+title: "Neuronal receptor programs in human adipose tissue during aging and obesity: reproducible analysis code"
+version: 0.2.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/Hongshangchu/Adipose-neuronal-receptor-remodeling"
+references:
+  - type: article
+    title: "A single-cell atlas of human and mouse white adipose tissue"
+    authors:
+      - family-names: "Emont"
+        given-names: "Margo P."
+    journal: "Nature"
+    year: 2022
+    volume: 603
+    pages: "926-933"
+    doi: "10.1038/s41586-022-04518-2"
+    notes: "Source study for GSE176171 and GSE176067"
+  - type: article
+    title: "Aging human abdominal subcutaneous white adipose tissue at single cell resolution"
+    authors:
+      - family-names: "Whytock"
+        given-names: "Katie L."
+    journal: "Aging Cell"
+    year: 2024
+    volume: 23
+    issue: 11
+    pages: "e14287"
+    doi: "10.1111/acel.14287"
+    notes: "Source study for GSE235529"
+  - type: article
+    title: "Single-cell sequencing of human white adipose tissue identifies new cell states in health and obesity"
+    authors:
+      - family-names: "Hildreth"
+        given-names: "Andrew D."
+    journal: "Nature Immunology"
+    year: 2021
+    volume: 22
+    pages: "639-653"
+    doi: "10.1038/s41590-021-00922-4"
+    notes: "Source study for optional GSE155960 supporting analysis"
